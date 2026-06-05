@@ -1,0 +1,7 @@
+CREATE TABLE aws_service (
+    service_id BIGSERIAL PRIMARY KEY,
+
+    service_name VARCHAR(100) NOT NULL UNIQUE,
+
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
